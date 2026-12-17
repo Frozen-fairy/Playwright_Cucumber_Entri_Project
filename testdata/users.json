@@ -1,0 +1,13 @@
+{
+  "newUser": {
+    "firstName": "Sibi",
+    "lastName": "Kumar",
+    "telephone": "9876543210",
+    "address": "12 Test Street",
+    "city": "Kochi",
+    "region": "Kerala",
+    "zip": "682001",
+    "country": "India",
+    "password": "Test@1234"
+  }
+}

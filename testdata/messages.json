@@ -1,0 +1,9 @@
+{
+  "accountCreated": "Your Account Has Been Created!",
+  "myAccount": "My Account",
+  "accountLogout": "Account Logout",
+  "orderProcessed": "Your Order Has Been Processed",
+  "cartAdded": "added to your shopping cart",
+  "loginError": "Incorrect",
+  "noResult": "no product"
+}

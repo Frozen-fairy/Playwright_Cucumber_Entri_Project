@@ -1,0 +1,10 @@
+{
+  "TC_E2E01": { "keyword": "shampoo" },
+  "TC_E2E02": { "category": "Makeup", "subCategory": "Lips", "quantity": 2 },
+  "TC_E2E03": { "category1": "Skincare", "category2": "Hair Care", "quantity": 3 },
+  "TC_E2E04": { "currency": "EUR", "currencySymbol": "€" },
+  "TC_E2E05": { "category": "Books", "subCategory": "Audio CD" },
+  "TC_INT01": { "category": "Makeup", "subCategory": "Lips", "quantity": 2, "emptyCartText": "0 Items - $0.00" },
+  "TC_COMP01": { "keyword": "shampoo", "noMatchKeyword": "xyzabc" },
+  "TC_NEG01": { "wrongPassword": "Wrong@999" }
+}
