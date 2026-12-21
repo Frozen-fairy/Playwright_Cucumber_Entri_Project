@@ -20,7 +20,7 @@ setDefaultTimeout(90 * 1000);
 
 BeforeAll(async function () {
   // Headless by default. Set HEADED=true to watch the browser.
-  browser = await chromium.launch({ headless: process.env.HEADED !== 'true' });
+  browser = await chromium.launch({ headless: process.env.HEADED == 'true' });
 
   // Creates the account used by the "existing account" scenarios (once for each worker)
   const context = await browser.newContext({ baseURL: BASE_URL });
